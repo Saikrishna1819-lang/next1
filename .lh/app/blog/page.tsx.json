@@ -1,0 +1,18 @@
+{
+    "sourceFile": "app/blog/page.tsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1762089516723,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1762089516723,
+            "name": "Commit-0",
+            "content": "export default function blog(){\r\n  return <h1> Welcome blog</h1>\r\n}"
+        }
+    ]
+}
